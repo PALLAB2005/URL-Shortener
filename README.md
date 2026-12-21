@@ -25,6 +25,3 @@ npm run dev
 - HTML
 - CSS
 - JavaScript
-
-## License
-MIT License

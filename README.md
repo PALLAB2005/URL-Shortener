@@ -16,12 +16,4 @@ cd YOUR_PROJECT
 npm install
 ```
 
-## Usage
-```bash
-npm run dev
-```
 
-## Technologies
-- HTML
-- CSS
-- JavaScript

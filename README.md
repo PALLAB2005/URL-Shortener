@@ -11,9 +11,4 @@ A short description of my project.
 
 ## Installation
 ```bash
-git clone YOUR_REPOSITORY_URL
-cd YOUR_PROJECT
-npm install
-```
-
-## my name Pallab Bag 
+git clone YOUR_REPOSITORY_
